@@ -1,0 +1,5 @@
+Epoch 1/5 | Train Loss: 0.1065, Acc: 0.9588 | Val Loss: 0.6360, Acc: 0.6875
+Epoch 2/5 | Train Loss: 0.0366, Acc: 0.9887 | Val Loss: 0.0526, Acc: 1.0000
+Epoch 3/5 | Train Loss: 0.0236, Acc: 0.9918 | Val Loss: 0.1389, Acc: 0.9375
+Epoch 4/5 | Train Loss: 0.0165, Acc: 0.9950 | Val Loss: 0.2281, Acc: 0.8750
+Epoch 5/5 | Train Loss: 0.0135, Acc: 0.9944 | Val Loss: 0.0295, Acc: 1.0000

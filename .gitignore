@@ -1,0 +1,27 @@
+[Scripts](http://_vscodecontentref_/0)
+# python -m tensorboard --logdir outputs/logs/tensorboard
+
+
+# Virtual environment
+venv/
+
+# Python cache and logs
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Large data and model files
+*.zip
+*.csv
+*.h5
+*.pkl
+*.npy
+*.npz
+
+# IDE and OS files
+.DS_Store
+*.swp
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

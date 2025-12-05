@@ -1,0 +1,2 @@
+*.h5 filter=lfs diff=lfs merge=lfs -text
+models/checkpoints/*.pth filter=lfs diff=lfs merge=lfs -text
